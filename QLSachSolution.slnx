@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="QLSach.BLL/QLSach.BLL.vbproj" Id="16d7860a-77ed-43d5-b8dc-5653b333f0df" />
+  <Project Path="QLSach.DAL/QLSach.DAL.vbproj" Id="99fa311c-5f4c-48af-9892-d55ade427048" />
+  <Project Path="QLSach.DTO/QLSach.DTO.vbproj" Id="89d49fb8-dd31-4aef-ac17-7c9023cdc3f1" />
+  <Project Path="QLSach.UI/QLSach.UI.csproj" Id="c3ab7ed2-65ea-410a-bdf3-e2f46c542ed5" />
+</Solution>
